@@ -1,0 +1,6 @@
+__pycache__/ 
+*.pyc 
+output/ 
+*.pkl 
+stego_out.png 
+your_image.png 
